@@ -29,15 +29,19 @@
 
 ## ⬇️ Instalar
 
+**Desde la versión 2.13.0 necesitas Internet y un correo habilitado por el administrador de Umbral.** Si ya tenías la aplicación, también debes tener acceso para abrirla tras la actualización. Solicítalo al administrador antes de actualizar.
+
 1. Descarga **[Umbral-Setup.exe](https://github.com/codezxmax/Umbral/releases/latest/download/Umbral-Setup.exe)** y ábrelo.
 2. Si Windows muestra «Windows protegió tu PC»: *Más información › Ejecutar de todas formas* (Umbral no está firmado digitalmente).
-3. Listo: queda en el menú Inicio. Se instala para tu usuario, sin pedir permisos de administrador.
+3. Abre Umbral desde el menú Inicio y confirma tu correo con el código recibido. El PIN local sigue disponible para desbloquear tus datos en este equipo.
 
 Necesita Windows 10 u 11 con WebView2 y .NET Framework 4.8, que ya vienen en Windows 11 y en casi todos los Windows 10.
 
 ## 🔄 Actualizaciones
 
-Umbral revisa este repositorio cada pocas horas. Cuando hay una versión nueva, la baja, comprueba que su suma SHA-256 sea la de `SHA256SUMS.txt` y la instala sola cuando el PC está bloqueado o lleva un rato sin usarse. Se cierra unos segundos y vuelve a abrirse; tus sesiones y ajustes se mantienen. Todo se maneja en *Preferencias › General › Actualizaciones*.
+La versión instalada comprueba las actualizaciones al abrirse y aproximadamente cada minuto. Con la aplicación cerrada, una tarea de Windows revisa las versiones durante tu sesión. Umbral comprueba la suma SHA-256 del instalador y espera a que termines de reproducir contenido o de usar las herramientas que podrían interrumpirse.
+
+Las instalaciones anteriores recibirán esta versión cuando su actualizador la detecte. Si tenías las actualizaciones desactivadas, descarga el instalador desde el enlace de arriba.
 
 ## 🗑️ Desinstalar
 
@@ -45,7 +49,11 @@ Umbral revisa este repositorio cada pocas horas. Cuando hay una versión nueva, 
 
 ## 🔒 Privacidad
 
-Todo queda en tu PC. Umbral no envía estadísticas: se conecta a internet para lo que abres, para tu correo y para buscar versiones nuevas aquí.
+Umbral verifica tu acceso con Supabase al abrirse y lo vuelve a comprobar durante la sesión. Al entrar se activa la sincronización cifrada de tareas, notas, bloc, historial y cola de reproducción, calendario local, ajustes compatibles, avisos, memoria, mensajes y chats. Puedes pausarla en **Preferencias → Nube**. Guarda el código de vinculación en un lugar seguro para recuperar tus datos en otro PC.
+
+El PIN, las semillas de autenticación y las sesiones de terceros se quedan en tu equipo. Gmail permite compartir de forma opcional una contraseña de aplicación nueva y cifrada entre los equipos vinculados. Para invalidarla, revócala en Google. Los respaldos manuales tienen una frase de cifrado propia y excluyen esa contraseña.
+
+Umbral también se conecta a los servicios que utilizas, a los proveedores de IA que elijas y a GitHub para comprobar las actualizaciones.
 
 ## 📄 Licencia y código
 
