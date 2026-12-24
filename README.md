@@ -55,9 +55,9 @@ El PIN, las semillas de autenticación y las sesiones de terceros se quedan en t
 
 Umbral también se conecta a los servicios que utilizas, a los proveedores de IA que elijas y a GitHub para comprobar las actualizaciones.
 
-## 📄 Licencia y código
+## 📄 Licencia
 
-Umbral es software libre bajo la licencia [GPL-3](LICENSE). Cada versión trae su código fuente (`Umbral-X.Y.Z-codigo.zip`) junto al instalador.
+Umbral se distribuye bajo la licencia [GPL-3](LICENSE).
 
 Incluye trabajo de terceros: el receptor del iPhone adaptado de [UxPlay](https://github.com/FDH2/UxPlay) (GPL-3), los decodificadores AAC-ELD y ALAC adaptados de [FFmpeg](https://ffmpeg.org) (LGPL-2.1+), Microsoft Edge WebView2, [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT), la letra [Nunito](https://github.com/googlefonts/nunito) (OFL 1.1) y datos de [SponsorBlock](https://sponsor.ajay.app) (CC BY-NC-SA 4.0). scrcpy y Virtual Display Driver se descargan aparte, desde sus páginas oficiales.
 
