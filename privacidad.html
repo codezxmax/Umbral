@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidad de Umbral</title>
+<meta name="description" content="Qué datos usa Umbral, dónde quedan, a quién se mandan y cómo borrarlos.">
+<link rel="icon" href="icono.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><div class="ancho">
+<a class="marca" href="./"><img src="icono.png" alt="" width="38" height="38">Umbral</a>
+<nav aria-label="Páginas"><a href="privacidad.html" aria-current="page">Privacidad</a><a href="condiciones.html">Condiciones</a><a href="https://github.com/codezxmax/Umbral/issues">Ayuda</a></nav>
+</div></header>
+<main class="ancho">
+<div class="texto">
+<h1>Política de privacidad</h1>
+<p class="nota">Vigente desde el 24 de diciembre de 2026, para Umbral 2.16.0 y las versiones que sigan.</p>
+
+<div class="corto">
+<h3 style="margin-top:0">En corto</h3>
+<ul>
+<li>Umbral es un programa que corre en tu PC. Tu correo va directo entre Gmail y tu PC.</li>
+<li>No vende datos, no agrega publicidad y no lleva estadísticas de uso.</li>
+<li>Lo que se sincroniza entre tus equipos sale cifrado de tu PC. Quien administra Umbral no lo puede leer.</li>
+<li>Un asistente de inteligencia artificial recibe algo de tu correo solo cuando tú lo usas.</li>
+</ul>
+</div>
+
+<h2 id="google">Tu cuenta de Google</h2>
+<h3>Qué permiso pide y para qué</h3>
+<p>Uno solo: leer, redactar, enviar y borrar tu correo de Gmail (<code>https://mail.google.com/</code>). Es el que Google exige para leer y enviar desde un programa de correo. Umbral lo usa para:</p>
+<ul>
+<li>mostrarte la bandeja de entrada y abrir los correos que eliges;</li>
+<li>avisarte cuando llega uno nuevo;</li>
+<li>marcarlos como leídos o no leídos;</li>
+<li>guardar en tu PC los archivos adjuntos que pides;</li>
+<li>enviar los correos que escribes.</li>
+</ul>
+<p>Aunque el permiso lo incluye, Umbral no borra correos. También le pregunta a Google cuál es la dirección de la cuenta que conectaste.</p>
+
+<h3>Dónde queda</h3>
+<ul>
+<li>Umbral nunca ve tu contraseña de Google.</li>
+<li>El permiso queda en ese PC, cifrado por Windows para tu usuario. No se sube a la nube ni entra en los respaldos.</li>
+<li>Los correos no pasan por un servidor de Umbral, y Umbral no guarda una copia de tu bandeja en el disco.</li>
+<li>El aviso de un correo nuevo sí queda guardado, con el remitente y el asunto, entre tus últimos 80 avisos. Si tienes la sincronización activa, esos avisos viajan cifrados a tus otros equipos.</li>
+<li>Las imágenes que un correo trae desde internet no se cargan hasta que tú lo pides.</li>
+<li>Lo que guardas a partir de un correo, como una tarea o un adjunto, y lo que un asistente te responde sobre él quedan como cualquier otra tarea, archivo o chat tuyo.</li>
+</ul>
+
+<h3>Los asistentes de inteligencia artificial</h3>
+<p>Umbral puede trabajar con Claude, ChatGPT o Gemini, con tu propia cuenta en cada uno. Reciben algo de tu correo solo en estos casos:</p>
+<ul>
+<li><b>Aprietas un botón en un correo</b> para resumirlo, responderlo o sacar sus tareas: se manda ese correo.</li>
+<li><b>Le pides algo sobre tu correo en un chat</b> con Umbral conectado: el asistente puede ver la lista de tus últimos correos y leer los que necesite para contestarte.</li>
+<li><b>Le escribes desde la ventana del asistente</b>: recibe un resumen de tu día, con cuántos correos tienes sin leer y el nombre de hasta tres remitentes.</li>
+</ul>
+<p>Para las frases con que te saluda durante el día, Umbral le manda solo cuántos correos tienes sin leer, nunca de quién son.</p>
+<p>Ningún asistente puede enviar un correo sin que antes lo veas completo y lo aceptes. Puedes desconectar cada uno de Umbral en <b>Preferencias</b>, en su sección (Asistente, ChatGPT o Gemini).</p>
+<p>Lo que recibe un asistente queda bajo la política de su empresa: <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a> o <a href="https://policies.google.com/privacy">Google</a>. Si no quieres que use tus conversaciones para entrenar sus modelos, revísalo en los ajustes de tu cuenta con esa empresa.</p>
+
+<h3>Uso limitado</h3>
+<p>El uso que Umbral hace de la información que recibe de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las API de Google</a>, incluidos los requisitos de uso limitado. Umbral:</p>
+<ul>
+<li>la usa solo para las funciones de correo que ves en el programa;</li>
+<li>no la vende ni la usa para publicidad;</li>
+<li>no la usa para entrenar modelos de inteligencia artificial;</li>
+<li>no deja que ninguna persona la lea;</li>
+<li>no se la pasa a nadie, salvo al asistente que tú elegiste y cuando lo usas.</li>
+</ul>
+
+<h3>Cómo quitar el permiso</h3>
+<p>En Umbral, <b>Correo › Salir de la cuenta</b> borra el acceso de ese PC. Si eliges <b>En todos mis equipos</b>, además lo retira en Google. También puedes quitarlo cuando quieras en <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</p>
+
+<h2>Tu cuenta de Umbral</h2>
+<p>Para abrir Umbral necesitas un correo habilitado. Entras con un código que llega a ese correo, y Umbral comprueba tu acceso mientras está abierto. En la base de datos, que está en <a href="https://supabase.com/privacy">Supabase</a>, quedan sin cifrar:</p>
+<ul>
+<li>tu correo, si eres usuario o administrador y si tu acceso está activo;</li>
+<li>los datos de tus sesiones, como la fecha y la dirección IP, y un registro de los cambios a tu acceso;</li>
+<li>tus equipos: su nombre en Windows, su versión de Umbral y cuándo se usaron por última vez.</li>
+</ul>
+
+<h2>Sincronización y respaldos</h2>
+<p>Tus tareas, notas, bloc, calendario local, historial y cola de lo que ves, preferencias, avisos, chats de Light Terminal, y la memoria y los mensajes del asistente se cifran en tu PC antes de subir. La clave la tienen solo tus equipos. Quien administra Umbral ve que hay datos y cuánto pesan, pero no su contenido.</p>
+<p>No se suben tu PIN, tus contraseñas, las sesiones de otros servicios ni el permiso de Google. Hay una excepción, solo si tú la pides: llevar a otro equipo una contraseña de aplicación de Gmail, que también viaja cifrada.</p>
+<p>Puedes pausar la sincronización y borrar tus respaldos en <b>Preferencias › Nube</b>.</p>
+
+<h2>Lo que queda en tu PC</h2>
+<p>Tus datos están en <code>%LOCALAPPDATA%\CodezxMax\Umbral</code>. Puedes cifrarlos en <b>Preferencias</b>, con <i>Cifrar los datos de Umbral</i>. Ahí también hay un registro de fallas, que no se manda a ninguna parte. Al desinstalar, Umbral pregunta si quieres borrarlos.</p>
+
+<h2>Otras conexiones</h2>
+<div class="tabla"><table>
+<tr><th>Con quién</th><th>Cuándo y qué recibe</th></tr>
+<tr><td>El asistente que elijas (Claude, ChatGPT o Gemini)</td><td>Lo que escribes o adjuntas en un chat y los archivos que le dejas usar. Las frases del día usan los títulos de algunas tareas y lo que tienes hoy en el calendario. En Recortes recibe una captura, o parte de ella, si lo pides o si dejas activa la revisión automática. Con Claude, esa revisión viene activa para los renglones con dudas.</td></tr>
+<tr><td>Las páginas que abres en Umbral, como YouTube, Netflix o Spotify</td><td>Lo mismo que en un navegador. Tus sesiones quedan en tu PC.</td></tr>
+<tr><td>Google</td><td>Lo que escribes en el buscador de videos, para darte sugerencias.</td></tr>
+<tr><td>SponsorBlock</td><td>Una parte del código del video de YouTube, para saltar los patrocinios. Se puede apagar.</td></tr>
+<tr><td>Discord</td><td>Lo que estás viendo, solo si lo activas.</td></tr>
+<tr><td>GitHub, npm y las páginas de los asistentes</td><td>Consultas para saber si hay versiones nuevas y descargarlas.</td></tr>
+<tr><td>Tus calendarios suscritos</td><td>La dirección que tú pegaste, para bajar los eventos.</td></tr>
+</table></div>
+<p>Como en cualquier conexión a internet, cada uno de esos servicios ve tu dirección IP.</p>
+<p>Las fotos que mandas con el teléfono y la pantalla del celular viajan por tu propia red, sin pasar por internet. Las fotos van sin cifrar, así que úsalo en una red de confianza.</p>
+
+<h2>Cuánto tiempo y cómo borrar</h2>
+<p>Tu cuenta y lo que hay en la nube se conservan mientras tengas acceso. Si quieres borrarlos, pídelo a quien te habilitó: al borrar la cuenta se borran también sus equipos, sus datos sincronizados y sus respaldos. Tu correo puede quedar en el registro de cambios de acceso.</p>
+
+<h2>Cambios y contacto</h2>
+<p>Si esta política cambia, la nueva versión se publica aquí con su fecha.</p>
+<p>Para preguntas usa la <a href="https://github.com/codezxmax/Umbral/issues">página de ayuda</a>. Es pública, así que no escribas datos personales ahí. Para algo privado, escribe al correo de asistencia que Google muestra cuando conectas tu cuenta.</p>
+</div>
+</main>
+<footer><div class="ancho">
+<p>Hecho por <a href="https://github.com/codezxmax">CodezxMax</a>. <a href="privacidad.html">Privacidad</a> · <a href="condiciones.html">Condiciones</a> · <a href="https://github.com/codezxmax/Umbral/issues">Ayuda</a></p>
+<p>Umbral no es un producto de Google, Anthropic, OpenAI ni Microsoft. Gmail y Google son marcas de Google LLC. Letra <a href="OFL-Nunito.txt">Nunito</a> (OFL 1.1).</p>
+</div></footer>
+</body>
+</html>
