@@ -11,7 +11,6 @@
 <p align="center">
   <a href="https://github.com/codezxmax/Umbral/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/codezxmax/Umbral?label=versi%C3%B3n&color=FF8A65"></a>
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white">
-  <a href="LICENSE"><img alt="Licencia GPL-3" src="https://img.shields.io/badge/licencia-GPL--3-blue"></a>
 </p>
 
 <p align="center">
@@ -23,7 +22,7 @@
 - 📺 **Ventana flotante** para ver YouTube, Netflix, Spotify, Twitch o Crunchyroll mientras trabajas, siempre encima.
 - 📬 **Correo** de Gmail, **tareas** con recordatorio, **notas** y un **bloc**, con avisos de Windows.
 - 🤖 **Light Terminal**: Claude Code, ChatGPT y Gemini con tus cuentas, tus carpetas y PowerShell.
-- 📱 **La pantalla del celular** en el PC: iPhone con Duplicar pantalla y Android por Wi-Fi o cable.
+- 📱 **Tu teléfono en el PC**: la pantalla del Android por Wi-Fi o cable, y las fotos o documentos que escanees con cualquier teléfono.
 - 🧰 **Herramientas** al estilo PowerToys: Despierto, selector de color, Mouse sin bordes y Pantalla extra (otro PC como segunda pantalla).
 - 🔄 **Se actualiza solo**, cuando no estás usando el PC.
 
@@ -53,12 +52,12 @@ Umbral verifica tu acceso con Supabase al abrirse y lo vuelve a comprobar durant
 
 El PIN, las semillas de autenticación y las sesiones de terceros se quedan en tu equipo. Gmail permite compartir de forma opcional una contraseña de aplicación nueva y cifrada entre los equipos vinculados. Para invalidarla, revócala en Google. Los respaldos manuales tienen una frase de cifrado propia y excluyen esa contraseña.
 
-Umbral también se conecta a los servicios que utilizas, a los proveedores de IA que elijas y a GitHub para comprobar las actualizaciones.
+Umbral también se conecta a los servicios que utilizas, a los proveedores de IA que elijas y a GitHub para comprobar las actualizaciones. El detalle está en la [política de privacidad](https://codezxmax.github.io/Umbral/privacidad.html).
 
 ## 📄 Licencia
 
-Umbral se distribuye bajo la licencia [GPL-3](LICENSE).
+© CodezxMax. Todos los derechos reservados desde la versión 2.16.0: puedes instalarlo y usarlo gratis ([licencia](LICENSE)). Las versiones hasta la 2.15.0 se publicaron bajo la [GPL-3](https://www.gnu.org/licenses/gpl-3.0.html) y siguen con ella.
 
-Incluye trabajo de terceros: el receptor del iPhone adaptado de [UxPlay](https://github.com/FDH2/UxPlay) (GPL-3), los decodificadores AAC-ELD y ALAC adaptados de [FFmpeg](https://ffmpeg.org) (LGPL-2.1+), Microsoft Edge WebView2, [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT), la letra [Nunito](https://github.com/googlefonts/nunito) (OFL 1.1) y datos de [SponsorBlock](https://sponsor.ajay.app) (CC BY-NC-SA 4.0). scrcpy y Virtual Display Driver se descargan aparte, desde sus páginas oficiales.
+Incluye trabajo de terceros, cada uno con su propia licencia: Microsoft Edge WebView2, [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT), la letra [Nunito](https://github.com/googlefonts/nunito) (OFL 1.1) y datos de [SponsorBlock](https://sponsor.ajay.app) (CC BY-NC-SA 4.0). scrcpy se descarga aparte, desde su página oficial. La lista completa viene con el programa.
 
 <p align="center">Hecho por <a href="https://github.com/codezxmax">CodezxMax</a></p>
